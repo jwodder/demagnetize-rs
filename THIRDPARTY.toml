@@ -5181,7 +5181,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "byteorder"
-package_version = "1.5.0"
+package_version = "1.5.1"
 repository = "https://github.com/BurntSushi/byteorder"
 license = "Unlicense OR MIT"
 
@@ -14983,7 +14983,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "http"
-package_version = "1.5.0"
+package_version = "1.6.0"
 repository = "https://github.com/hyperium/http"
 license = "MIT OR Apache-2.0"
 
