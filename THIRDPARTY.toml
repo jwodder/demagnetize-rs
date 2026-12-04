@@ -24099,7 +24099,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "pin-project-lite"
-package_version = "0.2.18"
+package_version = "0.2.19"
 repository = "https://github.com/taiki-e/pin-project-lite"
 license = "Apache-2.0 OR MIT"
 
