@@ -2,7 +2,7 @@ root_name = "demagnetize"
 
 [[third_party_libraries]]
 package_name = "anstream"
-package_version = "1.0.0"
+package_version = "1.0.1"
 repository = "https://github.com/rust-cli/anstyle.git"
 license = "MIT OR Apache-2.0"
 
@@ -221,7 +221,7 @@ text = """
       same "printed page" as the copyright notice for easier
       identification within third-party archives.
 
-   Copyright {yyyy} {name of copyright owner}
+   Copyright Individual contributors
 
    Licensed under the Apache License, Version 2.0 (the "License");
    you may not use this file except in compliance with the License.
@@ -239,7 +239,7 @@ text = """
 
 [[third_party_libraries]]
 package_name = "anstyle"
-package_version = "1.0.14"
+package_version = "1.0.15"
 repository = "https://github.com/rust-cli/anstyle.git"
 license = "MIT OR Apache-2.0"
 
@@ -476,7 +476,7 @@ text = """
 
 [[third_party_libraries]]
 package_name = "anstyle-parse"
-package_version = "1.0.0"
+package_version = "1.0.1"
 repository = "https://github.com/rust-cli/anstyle.git"
 license = "MIT OR Apache-2.0"
 
@@ -713,7 +713,7 @@ text = """
 
 [[third_party_libraries]]
 package_name = "anstyle-query"
-package_version = "1.1.5"
+package_version = "1.1.6"
 repository = "https://github.com/rust-cli/anstyle.git"
 license = "MIT OR Apache-2.0"
 
@@ -950,7 +950,7 @@ text = """
 
 [[third_party_libraries]]
 package_name = "anstyle-wincon"
-package_version = "3.0.11"
+package_version = "3.0.12"
 repository = "https://github.com/rust-cli/anstyle.git"
 license = "MIT OR Apache-2.0"
 
@@ -1909,7 +1909,7 @@ DEALINGS IN THE SOFTWARE.
 
 [[third_party_libraries]]
 package_name = "aws-lc-rs"
-package_version = "1.19.0"
+package_version = "1.20.0"
 repository = "https://github.com/aws/aws-lc-rs"
 license = "ISC AND (Apache-2.0 OR ISC)"
 
@@ -2329,7 +2329,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 [[third_party_libraries]]
 package_name = "aws-lc-sys"
-package_version = "0.47.0"
+package_version = "0.48.0"
 repository = "https://github.com/aws/aws-lc-rs"
 license = "ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)"
 
@@ -4455,7 +4455,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 [[third_party_libraries]]
 package_name = "bitflags"
-package_version = "2.13.2"
+package_version = "2.13.4"
 repository = "https://github.com/bitflags/bitflags"
 license = "MIT OR Apache-2.0"
 
@@ -4697,7 +4697,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "block-buffer"
-package_version = "0.12.1"
+package_version = "0.12.3"
 repository = "https://github.com/RustCrypto/utils"
 license = "MIT OR Apache-2.0"
 
@@ -5776,7 +5776,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "cipher"
-package_version = "0.5.2"
+package_version = "0.5.3"
 repository = "https://github.com/RustCrypto/traits"
 license = "MIT OR Apache-2.0"
 
@@ -6966,7 +6966,7 @@ text = """
 
 [[third_party_libraries]]
 package_name = "colorchoice"
-package_version = "1.0.5"
+package_version = "1.0.6"
 repository = "https://github.com/rust-cli/anstyle.git"
 license = "MIT OR Apache-2.0"
 
@@ -7203,7 +7203,7 @@ text = """
 
 [[third_party_libraries]]
 package_name = "combine"
-package_version = "4.6.9"
+package_version = "4.6.10"
 repository = "https://github.com/Marwes/combine"
 license = "MIT"
 
@@ -8202,7 +8202,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "cpufeatures"
-package_version = "0.3.1"
+package_version = "0.3.2"
 repository = "https://github.com/RustCrypto/utils"
 license = "MIT OR Apache-2.0"
 
@@ -8930,7 +8930,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "data-encoding"
-package_version = "2.11.1"
+package_version = "2.12.0"
 repository = "https://github.com/ia0/data-encoding"
 license = "MIT"
 
@@ -8939,8 +8939,8 @@ license = "MIT"
 text = """
 The MIT License (MIT)
 
-Copyright (c) 2015-2020 Julien Cretin
-Copyright (c) 2017-2020 Google Inc.
+Copyright (c) 2015 Julien Cretin
+Copyright (c) 2017 Google Inc.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -13494,7 +13494,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "getrandom"
-package_version = "0.4.3"
+package_version = "0.4.4"
 repository = "https://github.com/rust-random/getrandom"
 license = "MIT OR Apache-2.0"
 
@@ -15534,7 +15534,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "hybrid-array"
-package_version = "0.4.15"
+package_version = "0.4.16"
 repository = "https://github.com/RustCrypto/hybrid-array"
 license = "MIT OR Apache-2.0"
 
@@ -15776,7 +15776,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "hyper"
-package_version = "1.13.0"
+package_version = "1.13.1"
 repository = "https://github.com/hyperium/hyper"
 license = "MIT"
 
@@ -15806,7 +15806,7 @@ THE SOFTWARE.
 
 [[third_party_libraries]]
 package_name = "hyper-rustls"
-package_version = "0.27.10"
+package_version = "0.27.11"
 repository = "https://github.com/rustls/hyper-rustls"
 license = "Apache-2.0 OR ISC OR MIT"
 
@@ -16068,7 +16068,7 @@ DEALINGS IN THE SOFTWARE.
 
 [[third_party_libraries]]
 package_name = "hyper-util"
-package_version = "0.1.21"
+package_version = "0.1.23"
 repository = "https://github.com/hyperium/hyper-util"
 license = "MIT"
 
@@ -16981,7 +16981,7 @@ DEALINGS IN THE SOFTWARE.
 
 [[third_party_libraries]]
 package_name = "indexmap"
-package_version = "2.14.2"
+package_version = "2.15.0"
 repository = "https://github.com/indexmap-rs/indexmap"
 license = "Apache-2.0 OR MIT"
 
@@ -18384,7 +18384,7 @@ END OF TERMS AND CONDITIONS
 
 [[third_party_libraries]]
 package_name = "jiff"
-package_version = "1.1.0"
+package_version = "1.2.0"
 repository = "https://github.com/BurntSushi/jiff"
 license = "Unlicense OR MIT"
 
@@ -18445,7 +18445,7 @@ THE SOFTWARE.
 
 [[third_party_libraries]]
 package_name = "jiff-core"
-package_version = "1.1.0"
+package_version = "1.1.2"
 repository = "https://github.com/BurntSushi/jiff"
 license = "Unlicense OR MIT"
 
@@ -18506,7 +18506,7 @@ THE SOFTWARE.
 
 [[third_party_libraries]]
 package_name = "jiff-static"
-package_version = "1.1.0"
+package_version = "1.2.0"
 repository = "https://github.com/BurntSushi/jiff"
 license = "Unlicense OR MIT"
 
@@ -18567,7 +18567,7 @@ THE SOFTWARE.
 
 [[third_party_libraries]]
 package_name = "jiff-tzdb"
-package_version = "1.0.0"
+package_version = "1.0.1"
 repository = "https://github.com/BurntSushi/jiff"
 license = "Unlicense OR MIT"
 
@@ -19637,7 +19637,7 @@ text = """
 
 [[third_party_libraries]]
 package_name = "js-sys"
-package_version = "0.3.107"
+package_version = "0.3.109"
 repository = "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys"
 license = "MIT OR Apache-2.0"
 
@@ -19879,7 +19879,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "libc"
-package_version = "0.2.191"
+package_version = "0.2.192"
 repository = "https://github.com/rust-lang/libc"
 license = "MIT OR Apache-2.0"
 
@@ -21141,7 +21141,7 @@ the following restrictions:
 
 [[third_party_libraries]]
 package_name = "memchr"
-package_version = "2.8.3"
+package_version = "2.8.4"
 repository = "https://github.com/BurntSushi/memchr"
 license = "Unlicense OR MIT"
 
@@ -21202,7 +21202,7 @@ THE SOFTWARE.
 
 [[third_party_libraries]]
 package_name = "mio"
-package_version = "1.2.5"
+package_version = "1.2.6"
 repository = "https://github.com/tokio-rs/mio"
 license = "MIT"
 
@@ -21988,7 +21988,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "num_enum"
-package_version = "0.7.6"
+package_version = "0.7.7"
 repository = "https://github.com/illicitonion/num_enum"
 license = "BSD-3-Clause OR MIT OR Apache-2.0"
 
@@ -22235,7 +22235,7 @@ END OF TERMS AND CONDITIONS
 
 [[third_party_libraries]]
 package_name = "num_enum_derive"
-package_version = "0.7.6"
+package_version = "0.7.7"
 repository = "https://github.com/illicitonion/num_enum"
 license = "BSD-3-Clause OR MIT OR Apache-2.0"
 
@@ -25044,7 +25044,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "proc-macro2"
-package_version = "1.0.107"
+package_version = "1.0.113"
 repository = "https://github.com/dtolnay/proc-macro2"
 license = "MIT OR Apache-2.0"
 
@@ -26146,7 +26146,7 @@ END OF TERMS AND CONDITIONS
 
 [[third_party_libraries]]
 package_name = "r-efi"
-package_version = "6.0.0"
+package_version = "7.2.0"
 repository = "https://github.com/r-efi/r-efi"
 license = "MIT OR Apache-2.0 OR LGPL-2.1-or-later"
 
@@ -26164,7 +26164,7 @@ text = "NOT FOUND"
 
 [[third_party_libraries]]
 package_name = "rand"
-package_version = "0.10.4"
+package_version = "0.10.5"
 repository = "https://github.com/rust-random/rand"
 license = "MIT OR Apache-2.0"
 
@@ -27815,7 +27815,7 @@ for the license to code that was sourced from the once_cell project.
 
 [[third_party_libraries]]
 package_name = "rustc-hash"
-package_version = "2.1.3"
+package_version = "2.1.5"
 repository = "https://github.com/rust-lang/rustc-hash"
 license = "Apache-2.0 OR MIT"
 
@@ -28028,7 +28028,7 @@ DEALINGS IN THE SOFTWARE."""
 
 [[third_party_libraries]]
 package_name = "rustix"
-package_version = "1.1.6"
+package_version = "1.1.7"
 repository = "https://github.com/bytecodealliance/rustix"
 license = "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT"
 
@@ -28493,7 +28493,7 @@ DEALINGS IN THE SOFTWARE.
 
 [[third_party_libraries]]
 package_name = "rustls"
-package_version = "0.23.46"
+package_version = "0.23.49"
 repository = "https://github.com/rustls/rustls"
 license = "Apache-2.0 OR ISC OR MIT"
 
@@ -29980,7 +29980,7 @@ END OF TERMS AND CONDITIONS
 
 [[third_party_libraries]]
 package_name = "schannel"
-package_version = "0.1.30"
+package_version = "0.1.31"
 repository = "https://github.com/steffengy/schannel-rs"
 license = "MIT"
 
@@ -29988,6 +29988,7 @@ license = "MIT"
 license = "MIT"
 text = """
 Copyright (c) 2015 steffengy
+Portions of `src/link.rs` copyright (c) Microsoft Corporation.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
@@ -31149,7 +31150,7 @@ END OF TERMS AND CONDITIONS
 
 [[third_party_libraries]]
 package_name = "serde_json"
-package_version = "1.0.154"
+package_version = "1.0.158"
 repository = "https://github.com/serde-rs/json"
 license = "MIT OR Apache-2.0"
 
@@ -31882,7 +31883,7 @@ DEALINGS IN THE SOFTWARE.
 
 [[third_party_libraries]]
 package_name = "smallvec"
-package_version = "1.16.6"
+package_version = "1.16.8"
 repository = "https://github.com/smallvec/smallvec"
 license = "MIT OR Apache-2.0"
 
@@ -32124,7 +32125,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "socket2"
-package_version = "0.6.5"
+package_version = "0.6.7"
 repository = "https://github.com/rust-lang/socket2"
 license = "MIT OR Apache-2.0"
 
@@ -32960,7 +32961,7 @@ END OF TERMS AND CONDITIONS
 
 [[third_party_libraries]]
 package_name = "syn"
-package_version = "3.0.10"
+package_version = "3.0.15"
 repository = "https://github.com/dtolnay/syn"
 license = "MIT OR Apache-2.0"
 
@@ -33175,7 +33176,7 @@ END OF TERMS AND CONDITIONS
 
 [[third_party_libraries]]
 package_name = "sync_wrapper"
-package_version = "1.0.2"
+package_version = "1.0.3"
 repository = "https://github.com/Actyx/sync_wrapper"
 license = "Apache-2.0"
 
@@ -33833,7 +33834,7 @@ END OF TERMS AND CONDITIONS
 
 [[third_party_libraries]]
 package_name = "thiserror"
-package_version = "2.0.21"
+package_version = "2.0.30"
 repository = "https://github.com/dtolnay/thiserror"
 license = "MIT OR Apache-2.0"
 
@@ -34263,7 +34264,7 @@ END OF TERMS AND CONDITIONS
 
 [[third_party_libraries]]
 package_name = "thiserror-impl"
-package_version = "2.0.21"
+package_version = "2.0.30"
 repository = "https://github.com/dtolnay/thiserror"
 license = "MIT OR Apache-2.0"
 
@@ -34774,7 +34775,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 [[third_party_libraries]]
 package_name = "tokio"
-package_version = "1.54.1"
+package_version = "1.55.1"
 repository = "https://github.com/tokio-rs/tokio"
 license = "MIT"
 
@@ -35619,7 +35620,7 @@ text = """
 
 [[third_party_libraries]]
 package_name = "toml_edit"
-package_version = "0.25.21+spec-1.1.0"
+package_version = "0.25.22+spec-1.1.0"
 repository = "https://github.com/toml-rs/toml"
 license = "MIT OR Apache-2.0"
 
@@ -36474,7 +36475,7 @@ DEALINGS IN THE SOFTWARE.
 
 [[third_party_libraries]]
 package_name = "tracing"
-package_version = "0.1.44"
+package_version = "0.1.45"
 repository = "https://github.com/tokio-rs/tracing"
 license = "MIT"
 
@@ -36510,7 +36511,7 @@ DEALINGS IN THE SOFTWARE.
 
 [[third_party_libraries]]
 package_name = "tracing-core"
-package_version = "0.1.36"
+package_version = "0.1.37"
 repository = "https://github.com/tokio-rs/tracing"
 license = "MIT"
 
@@ -38539,7 +38540,7 @@ DEALINGS IN THE SOFTWARE.
 
 [[third_party_libraries]]
 package_name = "wasm-bindgen"
-package_version = "0.2.130"
+package_version = "0.2.132"
 repository = "https://github.com/wasm-bindgen/wasm-bindgen"
 license = "MIT OR Apache-2.0"
 
@@ -38781,7 +38782,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "wasm-bindgen-futures"
-package_version = "0.4.80"
+package_version = "0.4.82"
 repository = "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/futures"
 license = "MIT OR Apache-2.0"
 
@@ -39023,7 +39024,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "wasm-bindgen-macro"
-package_version = "0.2.130"
+package_version = "0.2.132"
 repository = "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro"
 license = "MIT OR Apache-2.0"
 
@@ -39265,7 +39266,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "wasm-bindgen-macro-support"
-package_version = "0.2.130"
+package_version = "0.2.132"
 repository = "https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support"
 license = "MIT OR Apache-2.0"
 
@@ -39507,7 +39508,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "wasm-bindgen-shared"
-package_version = "0.2.130"
+package_version = "0.2.132"
 repository = "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/shared"
 license = "MIT OR Apache-2.0"
 
@@ -39749,7 +39750,7 @@ limitations under the License.
 
 [[third_party_libraries]]
 package_name = "web-sys"
-package_version = "0.3.107"
+package_version = "0.3.109"
 repository = "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/web-sys"
 license = "MIT OR Apache-2.0"
 
